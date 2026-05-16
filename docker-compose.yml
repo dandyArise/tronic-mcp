@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  supertonic-mcp:
+    build: .
+    container_name: supertonic-mcp
+    restart: unless-stopped
+    environment:
+      - LOG_LEVEL=INFO
+      - SUPERTONIC_API_KEY=${SUPERTONIC_API_KEY:-}
+    volumes:
+      - ./data:/app/data
+    # Use stdin/stdout if required by MCP, or expose ports if using SSE transport
+    # ports:
+    #   - "8000:8000"
