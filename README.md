@@ -1,5 +1,17 @@
 # Supertonic MCP Server
 
+<p align="center">
+  <a href="https://github.com/dandyArise/tronic-mcp/stargazers"><img src="https://img.shields.io/github/stars/dandyArise/tronic-mcp?style=flat-square" alt="GitHub stars"></a>
+  <img src="https://img.shields.io/github/languages/top/dandyArise/tronic-mcp?style=flat-square" alt="Primary language">
+  <img src="https://img.shields.io/github/last-commit/dandyArise/tronic-mcp?style=flat-square" alt="Last commit">
+</p>
+
+<p align="center">
+  <a href="#features">Features</a> ·
+  <a href="#local-installation">Local Installation</a> ·
+  <a href="#client-configurations">Client Configurations</a>
+</p>
+
 A production-ready Model Context Protocol (MCP) server for the Supertonic TTS engine. Designed to provide fast, high-quality Text-to-Speech capabilities to LLM clients like Claude Desktop, Cursor, and Cline.
 
 ## Features
